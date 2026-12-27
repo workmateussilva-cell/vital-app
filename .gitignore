@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+/dados/
+.env
+.venv/
+.pytest_cache/
+.claude/
+sincronizar.log
+sincronizar.avisado
+
+*.zip

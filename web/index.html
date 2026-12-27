@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vital</title>
+<meta name="theme-color" content="#0b0d1f">
+<meta name="versao" content="__VERSAO__">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vital">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/vital.webmanifest" crossorigin="use-credentials">
+<link rel="icon" href="/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icone-180.png">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/app.js" type="module"></script>
+</head>
+<body>
+<a class="saltar" href="#ecra">Saltar para o conteúdo</a>
+<div id="faixa-exemplo" hidden>Dados de exemplo <button type="button" id="sair-exemplo">Sair</button></div>
+<nav aria-label="Principal" id="nav"></nav>
+<div id="topo-tel" aria-hidden="true"></div>
+<main id="ecra" tabindex="-1" aria-busy="true"><div class="a-abrir" role="status" aria-label="A abrir"><i class="roda" aria-hidden="true"></i></div></main>
+<dialog id="folha" aria-labelledby="folha-titulo"></dialog>
+<div id="sem-rede" role="status" hidden>Sem ligação. Os valores podem estar desatualizados.</div>
+<div id="nota" role="status" aria-live="polite"></div>
+<noscript>O Vital precisa de JavaScript.</noscript>
+</body>
+</html>
